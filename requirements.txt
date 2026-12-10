@@ -1,0 +1,12 @@
+# Colab preinstalls everything except av and gdown.
+# Exact Colab versions are recorded in results/colab_versions.txt.
+torch>=2.5
+torchvision>=0.20
+transformers>=4.45
+av>=13
+gdown
+huggingface_hub
+safetensors
+scikit-learn
+numpy
+matplotlib

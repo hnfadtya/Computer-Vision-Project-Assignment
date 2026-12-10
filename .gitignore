@@ -1,0 +1,21 @@
+# data, checkpoints, archives (never commit)
+data/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.zip
+*.rar
+*.tar.gz
+*.avi
+*.mp4
+
+# python / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
