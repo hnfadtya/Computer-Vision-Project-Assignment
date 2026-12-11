@@ -1,0 +1,16 @@
+{
+  "top1": 69.0721649484536,
+  "top5": 90.95955590800952,
+  "mean_class": 68.58534168136467,
+  "n": 3783,
+  "perturb": "static",
+  "model": "openai/clip-vit-base-patch16",
+  "frames": 16,
+  "templates": [
+    "a photo of a person {}.",
+    "a video of a person {}.",
+    "a person doing {}.",
+    "a video frame of {}.",
+    "{}, a kind of human action."
+  ]
+}

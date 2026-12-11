@@ -1,0 +1,20 @@
+{
+  "top1": 26.0375363468147,
+  "top5": 46.523922812582605,
+  "mean_class": 24.882248018733524,
+  "n": 3783,
+  "perturb": "static",
+  "views": "5x3",
+  "ckpt": "/content/w/author_ft.pth",
+  "seconds": 191.9,
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "top1": 72.77293153581813,
+  "top5": 92.70420301348136,
+  "mean_class": 72.49799376181076,
+  "n": 3783,
+  "perturb": "normal",
+  "views": "5x3",
+  "ckpt": "/content/drive/MyDrive/ITB/7th-Semester/ComVis/Project-Assignment/checkpoints/k400_linear.pt",
+  "seconds": 200.6,
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  }
+}

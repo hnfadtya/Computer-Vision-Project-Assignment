@@ -1,0 +1,20 @@
+{
+  "top1": 65.47713454929949,
+  "top5": 92.78350515463917,
+  "mean_class": 64.41519599642793,
+  "n": 3783,
+  "perturb": "shuffle",
+  "views": "5x3",
+  "ckpt": "/content/drive/MyDrive/ITB/7th-Semester/ComVis/Project-Assignment/checkpoints/k400_full.pt",
+  "seconds": 192.3,
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  }
+}

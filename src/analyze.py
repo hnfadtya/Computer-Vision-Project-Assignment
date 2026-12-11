@@ -115,10 +115,11 @@ def dots(ax, rows, get, labels=True):
 
 
 def fig_groups(acc, tags, out):
-    fig, ax = plt.subplots(figsize=(6.2, 0.34 * len(tags) + 0.9))
+    fig, ax = plt.subplots(figsize=(2.45, 0.27 * len(tags) + 0.7))  # prints at one IEEE column
     dots(ax, tags, lambda t, g: acc[t, "normal", g])
-    ax.set(xlabel="Top-1 accuracy (%), bars show 95% CI", xlim=(0, 102))
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)
+    ax.set(xlabel="Top-1 accuracy (%)", xlim=(0, 102))
+    ax.tick_params(labelsize=7)
+    ax.legend(loc="lower right", bbox_to_anchor=(1.03, 1.0), ncol=2, fontsize=7, columnspacing=1.0, handletextpad=0.2)
     fig.savefig(f"{out}/figures/motion_vs_appearance.png")
     plt.close(fig)
 

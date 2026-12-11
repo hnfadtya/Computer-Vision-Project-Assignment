@@ -1,0 +1,20 @@
+{
+  "top1": 83.0293417922284,
+  "top5": 97.51519957705524,
+  "mean_class": 83.05956775868404,
+  "n": 3783,
+  "perturb": "reverse",
+  "views": "5x3",
+  "ckpt": "/content/drive/MyDrive/ITB/7th-Semester/ComVis/Project-Assignment/checkpoints/ucf_full_lr4x.pt",
+  "seconds": 194.1,
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  }
+}

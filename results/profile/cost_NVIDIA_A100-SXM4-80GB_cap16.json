@@ -1,0 +1,210 @@
+{
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  },
+  "cap_gb": 16.0,
+  "amp": "torch.bfloat16",
+  "pretrain": [
+    {
+      "mask": 0.75,
+      "batch": 8,
+      "ok": true,
+      "peak_gb": 3.361490249633789,
+      "reserved_gb": 3.892578125,
+      "step_s": 0.04612578799969924
+    },
+    {
+      "mask": 0.75,
+      "batch": 16,
+      "ok": true,
+      "peak_gb": 5.436540603637695,
+      "reserved_gb": 5.94921875,
+      "step_s": 0.06865436799944291
+    },
+    {
+      "mask": 0.75,
+      "batch": 24,
+      "ok": true,
+      "peak_gb": 7.573704719543457,
+      "reserved_gb": 8.349609375,
+      "step_s": 0.09576296599971101
+    },
+    {
+      "mask": 0.75,
+      "batch": 32,
+      "ok": true,
+      "peak_gb": 9.612698554992676,
+      "reserved_gb": 10.71484375,
+      "step_s": 0.12072822200025257
+    },
+    {
+      "mask": 0.75,
+      "batch": 48,
+      "ok": true,
+      "peak_gb": 13.798377990722656,
+      "reserved_gb": 15.3984375,
+      "step_s": 0.17355585299992526
+    },
+    {
+      "mask": 0.75,
+      "batch": 64,
+      "ok": false,
+      "error": "CUDA out of memory. Tried to allocate 588.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 62.91 GiB is free. Including non-PyTorch memory, this process has 16.33 GiB memory in use. 16.00 GiB allowed; Of the allocated memory 15.66 GiB is allocated by PyTorch, and 162.59 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CO"
+    },
+    {
+      "mask": 0.9,
+      "batch": 8,
+      "ok": true,
+      "peak_gb": 2.8411526679992676,
+      "reserved_gb": 3.208984375,
+      "step_s": 0.04173314600029698
+    },
+    {
+      "mask": 0.9,
+      "batch": 16,
+      "ok": true,
+      "peak_gb": 4.409361362457275,
+      "reserved_gb": 5.146484375,
+      "step_s": 0.05473306499970931
+    },
+    {
+      "mask": 0.9,
+      "batch": 24,
+      "ok": true,
+      "peak_gb": 5.9497389793396,
+      "reserved_gb": 6.71875,
+      "step_s": 0.07211808200008818
+    },
+    {
+      "mask": 0.9,
+      "batch": 32,
+      "ok": true,
+      "peak_gb": 7.527500152587891,
+      "reserved_gb": 8.634765625,
+      "step_s": 0.09123682600056782
+    },
+    {
+      "mask": 0.9,
+      "batch": 48,
+      "ok": true,
+      "peak_gb": 10.643610000610352,
+      "reserved_gb": 12.83203125,
+      "step_s": 0.1242707640003573
+    },
+    {
+      "mask": 0.9,
+      "batch": 64,
+      "ok": false,
+      "error": "CUDA out of memory. Tried to allocate 528.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 63.18 GiB is free. Including non-PyTorch memory, this process has 16.05 GiB memory in use. 16.00 GiB allowed; Of the allocated memory 13.23 GiB is allocated by PyTorch, and 2.32 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF"
+    }
+  ],
+  "frames": [
+    {
+      "attn": "naive",
+      "frames": 8,
+      "tokens": 784,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 2.7757673263549805,
+      "reserved_gb": 2.96484375,
+      "step_s": 0.03917168299994955
+    },
+    {
+      "attn": "naive",
+      "frames": 16,
+      "tokens": 1568,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 6.639639854431152,
+      "reserved_gb": 6.978515625,
+      "step_s": 0.05790317100036191
+    },
+    {
+      "attn": "naive",
+      "frames": 32,
+      "tokens": 3136,
+      "batch": 2,
+      "ok": false,
+      "error": "CUDA out of memory. Tried to allocate 902.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 62.77 GiB is free. Including non-PyTorch memory, this process has 16.46 GiB memory in use. 16.00 GiB allowed; Of the allocated memory 15.26 GiB is allocated by PyTorch, and 710.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CO"
+    },
+    {
+      "attn": "sdpa",
+      "frames": 8,
+      "tokens": 784,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 1.6886897087097168,
+      "reserved_gb": 1.87890625,
+      "step_s": 0.030624867000369704
+    },
+    {
+      "attn": "sdpa",
+      "frames": 16,
+      "tokens": 1568,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 2.2358717918395996,
+      "reserved_gb": 2.4453125,
+      "step_s": 0.03192727300029219
+    },
+    {
+      "attn": "sdpa",
+      "frames": 32,
+      "tokens": 3136,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 3.2630972862243652,
+      "reserved_gb": 3.552734375,
+      "step_s": 0.055714368999360886
+    },
+    {
+      "attn": "sdpa",
+      "frames": 64,
+      "tokens": 6272,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 5.385190963745117,
+      "reserved_gb": 5.802734375,
+      "step_s": 0.12478350599940313
+    },
+    {
+      "attn": "sdpa",
+      "frames": 128,
+      "tokens": 12544,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 9.583585739135742,
+      "reserved_gb": 9.73828125,
+      "step_s": 0.3565797429992017
+    }
+  ],
+  "extrapolation": [
+    {
+      "schedule": "UCF101, 3200 ep (Table 2)",
+      "mask": 0.75,
+      "clips": 30518400,
+      "best_batch": 48,
+      "clips_per_s": 276.56802793058597,
+      "gpu_days": 1.2771621682563943,
+      "paper_batch": 192,
+      "max_batch_under_cap": 48
+    },
+    {
+      "schedule": "K400, 800 ep (Table 2)",
+      "mask": 0.9,
+      "clips": 192000000,
+      "best_batch": 48,
+      "clips_per_s": 386.25335883395707,
+      "gpu_days": 5.7532761111276525,
+      "paper_batch": 1024,
+      "max_batch_under_cap": 48
+    }
+  ]
+}

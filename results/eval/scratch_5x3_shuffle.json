@@ -1,0 +1,20 @@
+{
+  "top1": 16.62701559608776,
+  "top5": 43.48400740153318,
+  "mean_class": 16.641611443487776,
+  "n": 3783,
+  "perturb": "shuffle",
+  "views": "5x3",
+  "ckpt": "/content/drive/MyDrive/ITB/7th-Semester/ComVis/Project-Assignment/checkpoints/scratch.pt",
+  "seconds": 192.2,
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  }
+}

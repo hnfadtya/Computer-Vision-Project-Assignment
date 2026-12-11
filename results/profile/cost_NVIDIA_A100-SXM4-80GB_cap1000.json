@@ -1,0 +1,272 @@
+{
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cpu_count": 12,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "driver": "580.82.07"
+  },
+  "cap_gb": 79.250732421875,
+  "amp": "torch.bfloat16",
+  "pretrain": [
+    {
+      "mask": 0.75,
+      "batch": 8,
+      "ok": true,
+      "peak_gb": 3.361490249633789,
+      "reserved_gb": 3.892578125,
+      "step_s": 0.04629769799976202
+    },
+    {
+      "mask": 0.75,
+      "batch": 16,
+      "ok": true,
+      "peak_gb": 5.436540603637695,
+      "reserved_gb": 5.94921875,
+      "step_s": 0.06872976900012873
+    },
+    {
+      "mask": 0.75,
+      "batch": 24,
+      "ok": true,
+      "peak_gb": 7.573704719543457,
+      "reserved_gb": 8.349609375,
+      "step_s": 0.09569334099978732
+    },
+    {
+      "mask": 0.75,
+      "batch": 32,
+      "ok": true,
+      "peak_gb": 9.612698554992676,
+      "reserved_gb": 10.71484375,
+      "step_s": 0.1207707859994116
+    },
+    {
+      "mask": 0.75,
+      "batch": 48,
+      "ok": true,
+      "peak_gb": 13.798377990722656,
+      "reserved_gb": 15.3984375,
+      "step_s": 0.17371602499952132
+    },
+    {
+      "mask": 0.75,
+      "batch": 64,
+      "ok": true,
+      "peak_gb": 17.953944206237793,
+      "reserved_gb": 20.1953125,
+      "step_s": 0.22557150299962814
+    },
+    {
+      "mask": 0.75,
+      "batch": 96,
+      "ok": true,
+      "peak_gb": 26.246556282043457,
+      "reserved_gb": 28.376953125,
+      "step_s": 0.33282305899956555
+    },
+    {
+      "mask": 0.75,
+      "batch": 128,
+      "ok": true,
+      "peak_gb": 34.58340358734131,
+      "reserved_gb": 37.529296875,
+      "step_s": 0.43725935600014054
+    },
+    {
+      "mask": 0.75,
+      "batch": 192,
+      "ok": true,
+      "peak_gb": 51.1998929977417,
+      "reserved_gb": 56.021484375,
+      "step_s": 0.6460124029999861
+    },
+    {
+      "mask": 0.9,
+      "batch": 8,
+      "ok": true,
+      "peak_gb": 2.8411526679992676,
+      "reserved_gb": 3.208984375,
+      "step_s": 0.04213776100004907
+    },
+    {
+      "mask": 0.9,
+      "batch": 16,
+      "ok": true,
+      "peak_gb": 4.409361362457275,
+      "reserved_gb": 5.146484375,
+      "step_s": 0.05487451599947235
+    },
+    {
+      "mask": 0.9,
+      "batch": 24,
+      "ok": true,
+      "peak_gb": 5.9497389793396,
+      "reserved_gb": 6.71875,
+      "step_s": 0.07180042900017725
+    },
+    {
+      "mask": 0.9,
+      "batch": 32,
+      "ok": true,
+      "peak_gb": 7.527500152587891,
+      "reserved_gb": 8.634765625,
+      "step_s": 0.0908056630005376
+    },
+    {
+      "mask": 0.9,
+      "batch": 48,
+      "ok": true,
+      "peak_gb": 10.643610000610352,
+      "reserved_gb": 12.83203125,
+      "step_s": 0.12470114400002785
+    },
+    {
+      "mask": 0.9,
+      "batch": 64,
+      "ok": true,
+      "peak_gb": 13.758026123046875,
+      "reserved_gb": 16.169921875,
+      "step_s": 0.1624791260001075
+    },
+    {
+      "mask": 0.9,
+      "batch": 96,
+      "ok": true,
+      "peak_gb": 19.962108612060547,
+      "reserved_gb": 23.7421875,
+      "step_s": 0.2365634220004722
+    },
+    {
+      "mask": 0.9,
+      "batch": 128,
+      "ok": true,
+      "peak_gb": 26.17957305908203,
+      "reserved_gb": 31.326171875,
+      "step_s": 0.3101155779995679
+    },
+    {
+      "mask": 0.9,
+      "batch": 192,
+      "ok": true,
+      "peak_gb": 38.647064208984375,
+      "reserved_gb": 46.697265625,
+      "step_s": 0.457428845999857
+    }
+  ],
+  "frames": [
+    {
+      "attn": "naive",
+      "frames": 8,
+      "tokens": 784,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 2.7757673263549805,
+      "reserved_gb": 2.96484375,
+      "step_s": 0.0393339880001804
+    },
+    {
+      "attn": "naive",
+      "frames": 16,
+      "tokens": 1568,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 6.639639854431152,
+      "reserved_gb": 6.978515625,
+      "step_s": 0.057790828999713995
+    },
+    {
+      "attn": "naive",
+      "frames": 32,
+      "tokens": 3136,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 21.09922695159912,
+      "reserved_gb": 22.125,
+      "step_s": 0.17068500599998515
+    },
+    {
+      "attn": "naive",
+      "frames": 64,
+      "tokens": 6272,
+      "batch": 2,
+      "ok": false,
+      "error": "CUDA out of memory. Tried to allocate 3.52 GiB. GPU 0 has a total capacity of 79.25 GiB of which 2.38 GiB is free. Including non-PyTorch memory, this process has 76.86 GiB memory in use. Of the allocated memory 72.93 GiB is allocated by PyTorch, and 3.41 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:T"
+    },
+    {
+      "attn": "sdpa",
+      "frames": 8,
+      "tokens": 784,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 1.6886897087097168,
+      "reserved_gb": 1.87890625,
+      "step_s": 0.02997471199978463
+    },
+    {
+      "attn": "sdpa",
+      "frames": 16,
+      "tokens": 1568,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 2.2358717918395996,
+      "reserved_gb": 2.4453125,
+      "step_s": 0.0308087510002224
+    },
+    {
+      "attn": "sdpa",
+      "frames": 32,
+      "tokens": 3136,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 3.2630972862243652,
+      "reserved_gb": 3.552734375,
+      "step_s": 0.055648968999776116
+    },
+    {
+      "attn": "sdpa",
+      "frames": 64,
+      "tokens": 6272,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 5.385190963745117,
+      "reserved_gb": 5.802734375,
+      "step_s": 0.12474227700022311
+    },
+    {
+      "attn": "sdpa",
+      "frames": 128,
+      "tokens": 12544,
+      "batch": 2,
+      "ok": true,
+      "peak_gb": 9.583585739135742,
+      "reserved_gb": 9.73828125,
+      "step_s": 0.35676448100002744
+    }
+  ],
+  "extrapolation": [
+    {
+      "schedule": "UCF101, 3200 ep (Table 2)",
+      "mask": 0.75,
+      "clips": 30518400,
+      "best_batch": 192,
+      "clips_per_s": 297.20791599105587,
+      "gpu_days": 1.188468419639442,
+      "paper_batch": 192,
+      "max_batch_under_cap": 192
+    },
+    {
+      "schedule": "K400, 800 ep (Table 2)",
+      "mask": 0.9,
+      "clips": 192000000,
+      "best_batch": 192,
+      "clips_per_s": 419.7374120128402,
+      "gpu_days": 5.294315347220567,
+      "paper_batch": 1024,
+      "max_batch_under_cap": 192
+    }
+  ]
+}
